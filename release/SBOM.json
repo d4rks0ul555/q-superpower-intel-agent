@@ -1,0 +1,117 @@
+{
+  "bom_format": "Q-SBOM-1",
+  "generated": "2026-12-29T12:48:50.518237+00:00",
+  "components": [
+    {
+      "name": "qagent",
+      "description": "mesin komando operasi",
+      "license": "internal",
+      "sha256": "36b1268480b441f2871a49ddd9abfbffc3b9c9084b5baaadd9a867c3fb0241d3"
+    },
+    {
+      "name": "radar",
+      "description": "radar narasi",
+      "license": "internal",
+      "sha256": "13cd283bec46ea5c5da3395a5b279401293e2bdccbf3811ec7c6b3a3c8e3bc56"
+    },
+    {
+      "name": "network_map",
+      "description": "peta jaringan amplifikasi",
+      "license": "internal",
+      "sha256": "70262ffd9cd62b984224c7930b90cf8d7ec3d4eb083f83672058ed7b75c8e463"
+    },
+    {
+      "name": "media_verify",
+      "description": "verifikator media 4D",
+      "license": "internal",
+      "sha256": "31b09519105296010b78c90a8aa9f8e9872c42cb964391bc57d34664a363d74d"
+    },
+    {
+      "name": "impersonation",
+      "description": "detektor akun tiruan",
+      "license": "internal",
+      "sha256": "51e8761130fc9e123a9e4ff084d482accbb2363955be993606c3450f6da43ef5"
+    },
+    {
+      "name": "sentiment",
+      "description": "sentimen & framing leksikon",
+      "license": "internal",
+      "sha256": "dfc834f0b80eab3a6a82f208bf20c7d7b071ea0ab9bfb6badfa7eeeccf4a720d"
+    },
+    {
+      "name": "site_monitor",
+      "description": "monitor perubahan situs",
+      "license": "internal",
+      "sha256": "6aa551d78971eb3ea79fa99c43ad0968308a95b9a846068c40ea5583d47803c0"
+    },
+    {
+      "name": "ach",
+      "description": "meja analisis ACH",
+      "license": "internal",
+      "sha256": "b74ccf59470c9543079d1cd354bfec4f61783e98b75b7928ed2424eac55d2816"
+    },
+    {
+      "name": "voice_module",
+      "description": "transkrip & isolasi suara",
+      "license": "internal",
+      "sha256": "a1bb9f37811194f0a46e01332dfbd8a2c9d5f201443662fbe05b8c21294c5c70"
+    },
+    {
+      "name": "geo_module",
+      "description": "geolokasi foto OSM",
+      "license": "internal",
+      "sha256": "25508b376ca7eb7cdddcad6b3bc86606580fb25a494b631e0683e3930692b4c2"
+    },
+    {
+      "name": "stix_export",
+      "description": "ekspor STIX 2.1",
+      "license": "internal",
+      "sha256": "dabfb3df28671147e056ffcf58af53d9429c8c664d911d1a75c0721db4bb828a"
+    },
+    {
+      "name": "inteldb",
+      "description": "graf Cypher lokal",
+      "license": "internal"
+    },
+    {
+      "name": "faster-whisper",
+      "description": "transkripsi offline",
+      "license": "MIT"
+    },
+    {
+      "name": "ExifTool",
+      "description": "metadata media",
+      "license": "Artistic/GPL"
+    },
+    {
+      "name": "ffmpeg",
+      "description": "proses media",
+      "license": "LGPL/GPL"
+    },
+    {
+      "name": "Tesseract",
+      "description": "OCR",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "c2patool",
+      "description": "provenance C2PA",
+      "license": "MIT/Apache-2.0"
+    },
+    {
+      "name": "monolith",
+      "description": "snapshot halaman",
+      "license": "MIT"
+    },
+    {
+      "name": "zword",
+      "description": "reverse engineering statis",
+      "license": "open-source (cek rilis)"
+    },
+    {
+      "name": "OpenStreetMap/Nominatim",
+      "description": "geolokasi",
+      "license": "ODbL"
+    }
+  ]
+}
